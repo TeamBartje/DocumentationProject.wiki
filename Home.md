@@ -10,3 +10,5 @@ Bij de uitwerking van deze opdracht maken we gebruik van de ATMEGA328p Chip. Dit
 Het parcours bestaat uit een zwarte baan die aan beide zijden omlijnd is met een witte lijn. Alsook is de weg voorzien van een witte stippellijn in het midden. Het parcours is 2 wagentjes breed en is gemaakt uit een een rubberen mat. Op het circuit zijn er RFID-tags aangebracht dat de checkpoints voorstellen. Op deze punten zal het wagentje informatie over zijn toestand doorsturen via Bluetooth naar de Raspberry Pi die dit vervolgens zal overbrengen aan de databank.
 
 We zullen trachten deze opdracht te optimaliseren en een zo snel mogelijke tijd neer te zetten gebruik makend van zo efficiënt mogelijke code.
+
+Enkele ideëen die we zouden willen realiseren bevinden zich [hier.](https://github.com/TeamBartje/DocumentationProject/blob/master/ideeEnPlannen.txt)
