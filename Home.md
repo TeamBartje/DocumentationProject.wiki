@@ -12,7 +12,7 @@ Het parcours bestaat uit een zwarte baan die aan beide zijden omlijnd is met een
 We zullen trachten deze opdracht te optimaliseren en een zo snel mogelijke tijd neer te zetten gebruik makend van zo efficiënt mogelijke code.
 
 
-Na te hebben gebrainstormed hebben we enkele ideeën/plannen:
+Na even brainstormen hebben we reeds volgende ideeën/plannen:
 
 -	4 infraroodsensors (€2 /stuk) vooraan, 2 kort bij elkaar in het midden. Zodanig gepositioneerd dat de stippellijn    zich in het midden        tussen de 2 sensors bevindt. En de andere twee, aan de uiterste hoeken. Achteraan nog een infraroodsensor met groter bereik om een idee te hebben van de oriëntatie tov. de stippellijn.
 -	Wat zullen we als de voorkant gebruiken:
